@@ -1,0 +1,71 @@
+group_label: D3
+
+# r: rotation counter-clockwise by 120 degrees around main-axis
+# f: rotation by 180 degrees around vertical-axis
+
+# Tendon Space Symmetries (combined side and cross tendons: indices 0-5 for side, 6-8 for cross)
+permutation_Q_ts:
+  identity: [0, 1, 2, 3, 4, 5, 6, 7, 8]
+  r:        [2, 0, 1, 5, 3, 4, 8, 6, 7]
+  r2:       [1, 2, 0, 4, 5, 3, 7, 8, 6]
+  f:        [5, 4, 3, 2, 1, 0, 8, 7, 6]
+  fr:       [3, 5, 4, 0, 2, 1, 6, 8, 7]
+  fr2:      [4, 3, 5, 1, 0, 2, 7, 6, 8]
+coeff_Q_ts:
+  identity: [1, 1, 1, 1, 1, 1, 1, 1, 1]
+  r:        [1, 1, 1, 1, 1, 1, 1, 1, 1]
+  r2:       [1, 1, 1, 1, 1, 1, 1, 1, 1]
+  f:        [1, 1, 1, 1, 1, 1, 1, 1, 1]
+  fr:       [1, 1, 1, 1, 1, 1, 1, 1, 1]
+  fr2:      [1, 1, 1, 1, 1, 1, 1, 1, 1]
+
+# Bar (Rod) Space Symmetries (for 3 rods; each rod has 6 features: 3 lin acc + 3 ang vel)
+permutation_Q_rod:
+  identity: [0, 1, 2] 
+  r:        [2, 0, 1]      
+  r2:       [1, 2, 0]      
+  f:        [1, 0, 2]      
+  fr:       [2, 1, 0]      
+  fr2:      [0, 2, 1]     
+coeff_Q_rod:
+  identity: [1, 1, 1, 1, 1, 1]
+  r:        [1, 1, 1, 1, 1, 1]
+  r2:       [1, 1, 1, 1, 1, 1]
+  f:        [1, 1, -1, 1, 1, -1]   # Subject to change; may need to use more complex transformation
+  fr:       [1, 1, -1, 1, 1, -1]
+  fr2:      [1, 1, -1, 1, 1, -1]
+
+# Endcap Space Symmetries (for 6 endcaps)
+permutation_Q_es:
+  identity: [0, 1, 2, 3, 4, 5]
+  r:        [4, 5, 0, 1, 2, 3]
+  r2:       [2, 3, 4, 5, 0, 1]
+  f:        [3, 2, 1, 0, 5, 4]
+  fr:       [5, 4, 3, 2, 1, 0]
+  fr2:      [1, 0, 5, 4, 3, 2]
+coeff_Q_es:
+  identity: [1, 1, 1, 1, 1, 1]
+  r:        [1, 1, 1, 1, 1, 1]
+  r2:       [1, 1, 1, 1, 1, 1]
+  f:        [1, 1, 1, 1, 1, 1]
+  fr:       [1, 1, 1, 1, 1, 1]
+  fr2:      [1, 1, 1, 1, 1, 1]
+
+# Label Space Symmetries (follow the same as endcap)
+permutation_Q_ls:
+  identity: [0, 1, 2, 3, 4, 5]
+  r:        [4, 5, 0, 1, 2, 3]
+  r2:       [2, 3, 4, 5, 0, 1]
+  f:        [3, 2, 1, 0, 5, 4]
+  fr:       [5, 4, 3, 2, 1, 0]
+  fr2:      [1, 0, 5, 4, 3, 2]
+coeff_Q_ls:
+  identity: [1, 1, 1, 1, 1, 1]
+  r:        [1, 1, 1, 1, 1, 1]
+  r2:       [1, 1, 1, 1, 1, 1]
+  f:        [1, 1, 1, 1, 1, 1]
+  fr:       [1, 1, 1, 1, 1, 1]
+  fr2:      [1, 1, 1, 1, 1, 1]
+
+
+

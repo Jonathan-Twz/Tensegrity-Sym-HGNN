@@ -1,0 +1,52 @@
+group_label: D3
+
+# Use this file for everything. Don't use the C3 file
+
+# Everything here can be visualized with the default config (e) figure in figures.
+# Notes:
+# The purpose of this config file is to help augment the dataset by assigning the correct values to each nodes
+# after applying some transformation.
+
+# r: rotation counter-clockwise by 120 degrees around main-axis
+# f: rotation by 180 degrees around vertical-axis
+
+# ST: Side Tendon Space Symmetries______________________________________________
+# q = [0, 1, 2, 3, 4, 5]
+# Pairs: 0-4, 1-5, 2-3
+# Example, the length of td_0 after rotating 120 degrees counter-clockwise should be the original length of td_2
+# |rotation counter-clockwise by 120 degrees around main-axis|rotation by 180 degrees around vertical-axis|
+permutation_Q_sts: [[2, 0, 1, 5, 3, 4], [5, 4, 3, 2, 1, 0]]
+# Tendon length is scalar, so no directional change.
+coeff_Q_sts: [[1, 1, 1, 1, 1, 1], [1, 1, 1, 1, 1, 1]]
+
+# CT: Cross Tendon Space Symmetries_____________________________________________
+# q = [0, 1, 2]
+# In default position, q = [td_6, td_7, td_8]
+# |rotation counter-clockwise by 120 degrees around main-axis|rotation by 180 degrees around vertical-axis|
+permutation_Q_cts: [[2, 0, 1], [2, 1, 0]]
+# Tendon length is scalar, so no directional change.
+coeff_Q_cts: [[1, 1, 1], [1, 1, 1]]
+
+# B: Bar Space Symmetries_______________________________________________________
+# q = [0, 1, 2]
+# q_lin (acc) = [x0, y0, z0, x1, y1, z1, x2, y2, z2]
+# q_ang (vel) = [x0, y0, z0, x1, y1, z1, x2, y2, z2]
+# In default position, q = [r01, r23, r45] (red, yellow, blue)
+# |rotation counter-clockwise by 120 degrees around main-axis|rotation by 180 degrees around vertical-axis|
+#permutation_Q_bs: [[2, 0, 1], [1, 0, 2]]
+permutation_Q_bs: [[6, 7, 8, 0, 1, 2, 3, 4, 5], [3, 4, 5, 0, 1, 2, 6, 7, 8]]
+coeff_Q_bs_lin: [[1, 1, 1, 1, 1, 1, 1, 1, 1], [-1, 1, -1, -1, 1, -1, -1, 1, -1]] # TODO: check imu transformations and signs (for C3, should not have sign change)
+coeff_Q_bs_ang: [[1, 1, 1, 1, 1, 1, 1, 1, 1], [-1, 1, -1, -1, 1, -1, -1, 1, -1]]
+
+# E: Endcap Space Symmetries____________________________________________________
+# q = [0, 1, 2, 3, 4, 5]
+# In default position, q = [s0, s1, s2, s3, s4, s5]
+# |rotation counter-clockwise by 120 degrees around main-axis|rotation by 180 degrees around vertical-axis|
+permutation_Q_es: [[4, 5, 0, 1, 2, 3], [3, 2, 1, 0, 5, 4]]
+coeff_Q_es: [[1, 1, 1, 1, 1, 1], [1, 1, 1, 1, 1, 1]]
+
+# L: Label Space Symmetries_____________________________________________________
+# q = [0, 1, 2, 3, 4, 5] same as endcap space definition
+# |rotation counter-clockwise by 120 degrees around main-axis|rotation by 180 degrees around vertical-axis|
+permutation_Q_ls: [[4, 5, 0, 1, 2, 3], [3, 2, 1, 0, 5, 4]]
+coeff_Q_ls: [[1, 1, 1, 1, 1, 1], [1, 1, 1, 1, 1, 1]]

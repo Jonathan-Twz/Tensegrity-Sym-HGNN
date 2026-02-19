@@ -1,0 +1,104 @@
+Testing files:
+file_paths = ["data/imu-tendon-contact-100hz-BL-largeturn.txt",
+              "data/imu-tendon-contact-100hz-BR-largeturn.txt",
+              "data/imu-tendon-contact-100hz-FL-largeturn.txt",
+              "data/imu-tendon-contact-100hz-FR-largeturn.txt"]
+
+###############################################################################
+Test 0
+###############################################################################
+Training files:
+file_paths = ["data/imu-tendon-contact-100hz-mix-various-radius.txt"]
+
+Results for CNN:
+Trained on all data:
+# BL-large
+# 0.8627, F1: 0.9444
+# BR-large
+# 0.7428, F1: 0.8849
+# FL-large
+# 0.7952, F1: 0.9057
+# FR-large
+# 0.8083, F1: 0.9179
+# Avg. Accuracy
+# 0.8022
+    # checkpoint_path = "CNN/checkpoints/classic-valley-9/epoch=29-val_CE_loss=0.01255.ckpt"
+
+Trained on 30000 sampled data:
+# BL-large
+# 0.0765, F1: 0.5322
+# BR-large
+# 0.0169, F1: 0.4607
+# FL-large
+# 0.0510, F1: 0.5216
+# FR-large
+# 0.0871, F1: 0.5342
+# Avg. Accuracy
+# 0.0579
+    # checkpoint_path = "CNN/checkpoints/daily-frog-10/epoch=44-val_CE_loss=0.18059.ckpt"
+
+    
+Results for MI-HGNN:
+Trained on 30000 sampled data:
+# BL-large
+# 0.4218, F1: 0.7654
+# BR-large
+# 0.4680, F1: 0.7962
+# FL-large
+# 0.4009, F1: 0.7273
+# FR-large
+# 0.4756, F1: 0.7982
+# Avg. Accuracy
+# 0.4416
+    # checkpoint_path = "checkpoints/decent-wind-85/epoch=36-val_CE_loss=0.12419.ckpt"
+
+
+Trained on 30000 sampled data, augmented to 180000 data:
+# BL-large
+# 0.7756, F1: 0.9262
+# BR-large
+# 0.6360, F1: 0.8632
+# FL-large
+# 0.7062, F1: 0.8831
+# FR-large
+# 0.7494, F1: 0.9112
+# Avg. Accuracy
+# 0.7168
+    # checkpoint_path = "checkpoints/crimson-dawn-24/epoch=14-val_CE_loss=0.00238.ckpt"
+
+
+Trained on all data:
+# BL-large
+# 0.7454, F1: 0.9152
+# BR-large
+# 0.6008, F1: 0.8476
+# FL-large
+# 0.6737, F1: 0.8768
+# FR-large
+# 0.7773, F1: 0.9182
+# Avg. Accuracy
+# 0.6993
+    # checkpoint_path = "checkpoints/laced-dragon-86/epoch=18-val_CE_loss=0.03638.ckpt"
+
+
+Results for Sym-HGNN (v1):
+Trained on 30000 sampled data:
+# BL-large
+# 0.8122, F1: 0.9370
+# BR-large
+# 0.7097, F1: 0.8833
+# FL-large
+# 0.7594, F1: 0.8981
+# FR-large
+# 0.7877, F1: 0.9247
+# Avg. Accuracy
+# 0.7673
+    # checkpoint_path = "checkpoints/serene-wind-82/epoch=22-val_CE_loss=0.05532.ckpt"
+
+Results for Sym-HGNN
+Trained on all data:
+
+accuracy:        tensor(0.8527, device='cuda:0')
+endcaps_avg_f1:  tensor(0.9412, device='cuda:0')
+
+# checkpoint_path = default="checkpoints/restful-lake-17/epoch=24-val_CE_loss=0.00684.ckpt"]

@@ -1,0 +1,7 @@
+name,samples_per_file,accuracy_64,avg_accuracy,avg_f1,checkpoint_path
+All,None,0.9132,0.9749,0.9732,/home/jonathan/Tensegrity-HGNN/checkpoints/fresh-wood-61/epoch=24-val_CE_loss=0.02012.ckpt
+F-FR-FL,None,0.8102,0.9402,0.9361,/home/jonathan/Tensegrity-HGNN/checkpoints/vocal-microwave-62/epoch=13-val_CE_loss=0.03305.ckpt
+F-FR-BR,None,0.7030,0.9028,0.8964,/home/jonathan/Tensegrity-HGNN/checkpoints/youthful-deluge-67/epoch=10-val_CE_loss=0.02557.ckpt
+FL-FR,None,0.7898,0.9301,0.9249,/home/jonathan/Tensegrity-HGNN/checkpoints/brisk-flower-64/epoch=12-val_CE_loss=0.04855.ckpt
+FL,None,0.7502,0.9180,0.9119,/home/jonathan/Tensegrity-HGNN/checkpoints/dashing-wind-65/epoch=17-val_CE_loss=0.06876.ckpt
+FR,None,0.3554,0.7306,0.7034,/home/jonathan/Tensegrity-HGNN/checkpoints/dauntless-capybara-66/epoch=28-val_CE_loss=0.05693.ckpt

@@ -1,0 +1,259 @@
+Testing files:
+file_paths = ["data/imu-tendon-contact-100hz-mix-clean-1.txt",
+              "data/imu-tendon-contact-100hz-mix-clean-2.txt",
+              "data/imu-tendon-contact-100hz-mix-clean-3.txt"]
+
+###############################################################################
+Test 0
+###############################################################################
+Training files:
+file_paths = ["data/imu-tendon-contact-100hz-forward.txt",
+              "data/imu-tendon-contact-100hz-FR.txt", 
+              "data/imu-tendon-contact-100hz-BR.txt",
+              "data/imu-tendon-contact-100hz-FL.txt",
+              "data/imu-tendon-contact-100hz-BL.txt",
+              "data/imu-tendon-contact-100hz-backward.txt"]
+
+Results for CNN:
+Trained on 30000 sampled data:
+# 0.0751 F1: 0.5106
+    # checkpoint_path = "CNN/checkpoints/soft-water-11/epoch=45-val_CE_loss=0.20247.ckpt"
+
+Trained on 30000 sampled data, augmented to 180000 data:
+# 0.0967, F1: 0.5215
+    # checkpoint_path = "CNN/checkpoints/lemon-sponge-13/epoch=41-val_CE_loss=0.14408.ckpt"
+
+Trained on all data (137028):
+# 0.9426 F1: 0.9819
+    # checkpoint_path = "CNN/checkpoints/visionary-mountain-2/epoch=45-val_CE_loss=0.02063.ckpt"
+    
+Results for MI-HGNN:
+Trained on 30000 sampled data:
+# 0.7954 F1: 0.9380
+    # checkpoint_path = "checkpoints/drawn-water-60/epoch=21-val_CE_loss=0.12723.ckpt"
+
+Trained on 30000 sampled data, augmented to 180000 data:
+# 0.9155, F1: 0.9746
+    # checkpoint_path = "checkpoints/electric-hill-21/epoch=28-val_CE_loss=0.00207.ckpt"
+
+Trained on all data (137028):
+# 0.8985 F1: 0.9692
+    # checkpoint_path = "checkpoints/effortless-wind-61/epoch=25-val_CE_loss=0.02752.ckpt"
+
+Results for Sym-HGNN (v1):
+Trained on 30000 sampled data:
+# 0.9162, F1: 0.9739
+    # checkpoint_path = "checkpoints/morning-dawn-72/epoch=6-val_CE_loss=0.03332.ckpt"
+
+###############################################################################
+Test 1
+###############################################################################
+Training files:
+file_paths = ["data/imu-tendon-contact-100hz-forward.txt",
+              "data/imu-tendon-contact-100hz-FR.txt", 
+              "data/imu-tendon-contact-100hz-FL.txt"]
+
+Results for CNN:
+Trained on 15000 sampled data:
+# 0.0701 F1: 0.5135
+    # checkpoint_path = "CNN/checkpoints/scarlet-pyramid-14/epoch=49-val_CE_loss=0.20165.ckpt"
+
+Trained on 15000 sampled data, augmented to 80000 data:
+# 0.0784 F1: 0.5066
+    # checkpoint_path = "CNN/checkpoints/vague-oath-17/epoch=49-val_CE_loss=0.15632.ckpt"
+
+Trained on all data:
+# 0.8362  F1: 0.9232
+    # checkpoint_path = "CNN/checkpoints/exalted-terrain-3/epoch=22-val_CE_loss=0.02116.ckpt"
+
+Results for MI-HGNN:
+Trained on 15000 sampled data:
+# 0.6065 F1: 0.8504
+    # checkpoint_path = "checkpoints/vibrant-monkey-64/epoch=49-val_CE_loss=0.38359.ckpt"
+
+Trained on 15000 sampled data, augmented to 80000 data:
+# 0.8209 F1: 0.9470
+    # checkpoint_path = "checkpoints/clean-tree-16/epoch=32-val_CE_loss=0.00748.ckpt"
+
+Results for Sym-HGNN (v1):
+Trained on 15000 sampled data:
+# 0.8910, F1: 0.9636
+    # checkpoint_path = "checkpoints/prime-wave-69/epoch=18-val_CE_loss=0.06701.ckpt"
+
+###############################################################################
+Test 2
+###############################################################################
+Training files:
+file_paths = ["data/imu-tendon-contact-100hz-forward.txt",
+              "data/imu-tendon-contact-100hz-FR.txt", 
+              "data/imu-tendon-contact-100hz-FL.txt"]
+
+Results for CNN:
+Trained on 30000 sampled data:
+# 0.0685 F1: 0.5143
+    # checkpoint_path = "CNN/checkpoints/glad-thunder-18/epoch=36-val_CE_loss=0.17342.ckpt"
+
+Trained on 30000 sampled data, augmented to 180000 data:
+# 0.0906 F1: 0.5086
+    # checkpoint_path = "CNN/checkpoints/electric-frog-19/epoch=47-val_CE_loss=0.12012.ckpt"
+
+Trained on all data:
+# 0.8362  F1: 0.9232
+    # checkpoint_path = "CNN/checkpoints/exalted-terrain-3/epoch=22-val_CE_loss=0.02116.ckpt"
+
+Results for MI-HGNN:
+Trained on 30000 sampled data:
+# 0.7179 F1: 0.8987
+    # checkpoint_path = "checkpoints/stellar-plant-65/epoch=49-val_CE_loss=0.21802.ckpt"
+
+Trained on 30000 sampled data, augmented to 180000 data:
+# 0.8875, F1: 0.9660
+    # checkpoint_path = "checkpoints/drawn-galaxy-22/epoch=7-val_CE_loss=0.00217.ckpt"
+
+Results for Sym-HGNN (v1):
+Trained on 30000 sampled data:
+# 0.9152, F1: 0.9710
+    # checkpoint_path = "checkpoints/curious-cosmos-73/epoch=7-val_CE_loss=0.02816.ckpt"
+
+###############################################################################
+Test 3
+###############################################################################
+Training files:
+file_paths = ["data/imu-tendon-contact-100hz-forward.txt",
+              "data/imu-tendon-contact-100hz-FR.txt", 
+              "data/imu-tendon-contact-100hz-BR.txt"]
+
+Results for CNN:
+Trained on all data:
+# 0.8380  F1: 0.9304
+    # checkpoint_path = "CNN/checkpoints/giddy-water-4/epoch=48-val_CE_loss=0.02037.ckpt"
+
+Results for MI-HGNN:
+Trained on 15000 sampled data:
+# 0.6673 F1: 0.8786
+    # checkpoint_path = "checkpoints/brisk-meadow-68/epoch=49-val_CE_loss=0.24878.ckpt"
+
+Trained on 15000 sampled data, augmented to 80000 data:
+# 0.7819 F1: 0.9313
+    # checkpoint_path = "checkpoints/divine-dust-17/epoch=28-val_CE_loss=0.00238.ckpt"
+
+Results for Sym-HGNN (v1):
+Trained on 15000 sampled data:
+# 0.8451, F1: 0.9488
+    # checkpoint_path = "checkpoints/summer-water-70/epoch=19-val_CE_loss=0.02593.ckpt"
+
+###############################################################################
+Test 4
+###############################################################################
+Training files:
+file_paths = ["data/imu-tendon-contact-100hz-forward.txt", 
+              "data/imu-tendon-contact-100hz-FR.txt", 
+              "data/imu-tendon-contact-100hz-BR.txt"]
+
+Results for CNN:
+Trained on all data:
+# 0.8380  F1: 0.9304
+    # checkpoint_path = "CNN/checkpoints/giddy-water-4/epoch=48-val_CE_loss=0.02037.ckpt"
+
+Results for MI-HGNN:
+Trained on 30000 sampled data:
+# 0.7090 F1: 0.8911
+    # checkpoint_path = "checkpoints/driven-frog-69/epoch=7-val_CE_loss=0.05121.ckpt"
+
+Trained on 30000 sampled data, augmented to 180000 data:
+# 0.8679, F1: 0.9587
+    # checkpoint_path = "checkpoints/classic-resonance-23/epoch=27-val_CE_loss=0.00140.ckpt"
+
+Results for Sym-HGNN (v1):
+Trained on 30000 sampled data:
+# 0.8491, F1: 0.9506
+    # checkpoint_path = "checkpoints/tough-galaxy-74/epoch=15-val_CE_loss=0.01359.ckpt"
+
+
+###############################################################################
+Test 5
+###############################################################################
+Training files:
+file_paths = ["data/imu-tendon-contact-100hz-FL.txt"]
+
+Results for CNN:
+Trained on all data:
+# 0.8076  F1: 0.9033
+    # checkpoint_path = "CNN/checkpoints/wise-lake-5/epoch=49-val_CE_loss=0.01327.ckpt"
+
+Results for MI-HGNN:
+Trained on 10000 sampled data:
+# 0.4785 F1: 0.7904
+    # checkpoint_path = "checkpoints/divine-gorge-76/epoch=42-val_CE_loss=0.58237.ckpt"
+
+Trained on 10000 sampled data, augmented to 60000 data:
+# 0.7835 F1: 0.9282
+    # checkpoint_path = "checkpoints/silvery-lion-19/epoch=12-val_CE_loss=0.00575.ckpt"
+
+Results for Sym-HGNN (v1):
+Trained on 10000 sampled data:
+# 0.8521, F1: 0.9488
+    # checkpoint_path = "checkpoints/glamorous-bird-75/epoch=29-val_CE_loss=0.06384.ckpt"
+
+###############################################################################
+Test 6
+###############################################################################
+Training files:
+file_paths = ["data/imu-tendon-contact-100hz-FR.txt"]
+
+Results for CNN:
+Trained on all data:
+# 0.4912  F1: 0.7444
+    # checkpoint_path = "CNN/checkpoints/comfy-rain-6/epoch=45-val_CE_loss=0.01629.ckpt"
+
+Results for MI-HGNN:
+Trained on 10000 sampled data:
+# 0.3473, F1: 0.6920
+    # checkpoint_path = "checkpoints/romulan-space-83/epoch=49-val_CE_loss=0.08372.ckpt"
+
+Trained on 10000 sampled data, augmented to 60000 data:
+# 0.5745 F1: 0.8358
+    # checkpoint_path = "checkpoints/andorian-kirk-20/epoch=6-val_CE_loss=0.00141.ckpt"
+
+Results for Sym-HGNN (v1):
+Trained on 10000 sampled data:
+# 0.6260, F1: 0.8434
+    # checkpoint_path = "checkpoints/vocal-snow-71/epoch=21-val_CE_loss=0.01989.ckpt"
+
+###############################################################################
+Test 7
+###############################################################################
+Training files:
+file_paths = ["data/imu-tendon-contact-100hz-FL.txt",
+              "data/imu-tendon-contact-100hz-FR.txt"]
+
+Results for CNN:
+Trained on all data:
+# 0.8148  F1: 0.9107
+    # checkpoint_path = "CNN/checkpoints/elated-silence-7/epoch=49-val_CE_loss=0.01389.ckpt"
+
+Results for MI-HGNN:
+Trained on 20000 sampled data:
+# 0.6620 F1: 0.8713
+    # checkpoint_path = "checkpoints/glad-snowball-78/epoch=12-val_CE_loss=0.28408.ckpt"
+
+Trained on 20000 sampled data, augmented to 120000 data:
+# 0.8696 F1: 0.9574
+    # checkpoint_path = "checkpoints/silvery-glitter-18/epoch=17-val_CE_loss=0.00188.ckpt"
+
+Results for Sym-HGNN (v1):
+Trained on 20000 sampled data:
+# 0.8758, F1: 0.9590
+    # checkpoint_path = "checkpoints/drawn-resonance-76/epoch=10-val_CE_loss=0.04274.ckpt"
+
+
+
+
+
+
+
+
+
+
+
+

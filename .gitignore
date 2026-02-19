@@ -1,0 +1,8 @@
+data/imu*.txt
+wandb/*
+checkpoints/*
+CNN/checkpoints/*
+CNN/wandb/*
+CNN/__pycache__/*
+/__pycache__/**
+*.pyc
